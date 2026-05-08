@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ab8836ae-1d30-41a9-a82a-2ef0bddd4872",
+    "userId": "5c283be7-16c0-4202-8181-c51db4783b0c",
+    "name": "Laptop Ali",
+    "type": "laptop",
+    "serialNumber": "SN-001",
+    "status": "active"
+  },
+  {
+    "id": "15e165d6-d2b6-4ace-8f5c-e9c08824ff3a",
+    "userId": "c0ff3c56-b3de-4dfc-88d2-656e401cbcfb",
+    "name": "Serveur Sara",
+    "type": "server",
+    "serialNumber": "SN-003",
+    "status": "maintenance"
+  }
+]

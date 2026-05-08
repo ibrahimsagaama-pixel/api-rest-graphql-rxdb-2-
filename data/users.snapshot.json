@@ -1,0 +1,20 @@
+[
+  {
+    "id": "5c283be7-16c0-4202-8181-c51db4783b0c",
+    "name": "Ali Ben Salah",
+    "email": "ali@example.com",
+    "password": "123456"
+  },
+  {
+    "id": "c065f125-0514-4cff-b1e1-0d913ab0d6b4",
+    "name": "Amira Khelil",
+    "email": "amira@example.com",
+    "password": "xyz789"
+  },
+  {
+    "id": "c0ff3c56-b3de-4dfc-88d2-656e401cbcfb",
+    "name": "Sara M.",
+    "email": "sara.m@example.com",
+    "password": "newpass"
+  }
+]
